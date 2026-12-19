@@ -6,7 +6,8 @@ requests
 joblib
 plotly
 openai
-pyarrow
+# pyarrow 26+ exige NumPy >= 2 (numpy está fijo en 1.26.4)
+pyarrow==25.0.1
 s3fs
 python-dotenv
 scikit-learn==1.5.1
